@@ -11,3 +11,6 @@
 
 !1-Release version/
 !1-Release version/**
+
+!2-curseforge/screenshots/
+!2-curseforge/screenshots/**
