@@ -1,0 +1,16 @@
+# 默认忽略所有临时文件与第三方参考目录，仅白名单追踪「牛大」原创内容
+*
+
+# 放行核心目录与仓库根文档
+!.gitignore
+!README.md
+!LICENSE.txt
+
+!0-Source code/
+!0-Source code/**
+
+!1-Release version/
+!1-Release version/**
+
+!软件手册/
+!软件手册/**

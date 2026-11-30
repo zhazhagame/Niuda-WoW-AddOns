@@ -1,0 +1,11 @@
+## Interface: 38002, 30405
+## Title: |cffC79C6E[牛大]|r |cff00BFFF小地图收纳盒|r (MinimapDock)
+## Notes: 极简小地图插件图标统一收集与管理：一键设置每个图标为「收纳 / 隐藏 / 独立小地图标」。命令：/mdock
+## Author: 牛大
+## Version: v1.0
+## IconTexture: Interface\AddOns\MinimapDock\Media\niuda_logo.png
+## SavedVariables: MinimapDockDB
+
+Core.lua
+Collector.lua
+UI.lua
