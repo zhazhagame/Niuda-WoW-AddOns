@@ -1,0 +1,13 @@
+## Interface: 38002, 30405
+## Title: |cffC79C6E[牛大]|r |cff00BFFF团队增益助手|r (RaidBuffCheck)
+## Notes: 魔兽世界泰坦重铸时光服(3.80.2)团队增益覆盖面板：直观显示团队已点亮与缺失的职业/天赋增益，方便挑选团队成员。命令：/rbc
+## Author: 牛大
+## Version: 1.0
+## IconTexture: Interface\AddOns\RaidBuffCheck\Media\niuda_logo.png
+## SavedVariables: RaidBuffCheckDB
+
+Core.lua
+Data.lua
+Scanner.lua
+UI.lua
+Minimap.lua
