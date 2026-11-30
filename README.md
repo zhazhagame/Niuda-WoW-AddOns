@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./软件手册/assets/niuda_logo.png" width="110" alt="清纯·牛大 Logo" />
+  <img src="./0-Source%20code/MinimapDock/Media/niuda_color_logo.png" width="110" alt="清纯·牛大 Logo" />
 </p>
 
 # 「清纯·牛大」魔兽世界插件系列（Niuda-WoW-AddOns）
@@ -11,9 +11,8 @@
 
 ## 目录说明
 
-- **`0-Source code/`**：完整中文注释开发版源码（供日常维护与学习参考）
-- **`1-Release version/`**：精简去注释正式发布版（可直接复制进游戏 `Interface\AddOns\` 使用）
-- **`软件手册/`**：全系列插件总览表与各插件图文使用手册
+- **`0-Source code/`**：完整中文注释开发版源码（清单见 [0-Source code/LIST.md](./0-Source%20code/LIST.md)）
+- **`1-Release version/`**：精简去注释正式发布版（清单见 [1-Release version/LIST.md](./1-Release%20version/LIST.md)，可直接复制进游戏 `Interface\AddOns\` 使用）
 
 ## 已收录插件
 
@@ -21,8 +20,6 @@
 | :--- | :---: | :---: | :--- |
 | **小地图收纳盒 (`MinimapDock`)** | `v1.0` | 时光服 `38002` | 极简零依赖小地图图标收纳与三态管理（收纳/隐藏/独立），自动释放网易有爱内置收纳 |
 | **小地图收纳盒·无限版 (`MinimapDockF`)** | `v1.0` | 无限服 `16001` | 专为《魔兽世界：无限》定制，动态适配大尺寸圆环边框 |
-
-> 完整清单与详细说明见 [软件手册/插件总览.md](./软件手册/插件总览.md)。
 
 ---
 
