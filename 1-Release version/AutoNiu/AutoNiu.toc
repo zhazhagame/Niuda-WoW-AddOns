@@ -1,0 +1,26 @@
+## Interface: 38002, 30405
+## Title: |cffC79C6E[牛大]|r|cff00BFFF强壮一键宏|r v1.0
+## Notes: 魔兽世界泰坦重铸时光服(3.80.2)原创三层解耦智能输出循环插件（调度内核 + 驱动工具层 + 全职业策略）。命令：/aniu 或 /autoniu
+## Author: 牛大
+## Version: v1.0
+## IconTexture: Interface\AddOns\AutoNiu\Media\niuda_logo.png
+## SavedVariables: AutoNiuDB
+
+Core.lua
+Driver\API.lua
+Kernel\Engine.lua
+UI\HUD.lua
+UI\ConfigFrame.lua
+UI\Minimap.lua
+APL\Mage_Frost.lua
+APL\Warlock_Destruction.lua
+APL\Rogue_Assassination.lua
+APL\Rogue_Combat.lua
+APL\Druid_FeralCat.lua
+APL\Druid_Balance.lua
+APL\Warrior_Arms.lua
+APL\Warrior_Fury.lua
+APL\Priest_Shadow.lua
+APL\DeathKnight_Frost.lua
+APL\Shaman_Elemental.lua
+APL\Hunter_BeastMastery.lua
